@@ -28,8 +28,37 @@ Education
 
 Work experience
 ======
-* May 2024 -- August 2024: Adjunct Faculty
-  * Teaching Calculus II
+* August 2024 -- Present: Assistant Professor
+  * Tallahassee State College. Dean: Dr. Kalynda Holton
+  * Teaching Assignments
+    * College Algebra          : AY2024–2025, AY2025–2026 and AY2026–2027
+    * Precalculus Trigonometry : Spring 2025, Summer 2025, Fall 2025
+    * Mathematics in Context   : Summer 2025
+    * Mathematical Thinking    : AY2025–2026
+    *  Precalculus Algebra     : Spring 2026, Summer 2026
+    *  Calculus for Management : Spring 2026, Summer 2026
+    *  Calculus I              : Fall 2026
+  * Services:
+    * Mentorship (Undergraduate Research)   : Student: Alex Kinsley. Title: A Visualization of Braid Groups
+    * Outreach                              : Chaired a table at Tallahassee Science Festival 2024 and 2026
+    * Faculty Representative                : Represented department at FTYCMA 2025
+    * Room Host (AI Innovation Summit 2026) : Introduced speakers, facilitated audience Q&A and provided session support
+  * Committees:
+    * Math Advisory Committee                 : Spring 2025, Fall 2025, Spring 2026, Fall 2026
+    * State Directed General Education Review : Summer 2025, Summer 2026
+    * Textbook Selection Committee            : AY 2025-2026 and AY 2026-2027
+  * Training:
+    * Active Learning in Mathematics
+    * Designing Engaging Discussion Boards
+    * AI in Action: Tools for Learning and Teaching
+    * Learning in Motion: Active Learning with AI
+    * UDOIT: Making Canvas Accessible
+    * Supplemental Instruction Leadership
+* May 2024 -- May 2025: Adjunct Faculty
+  * Florida State University. Hiring Manager: Dr. Monica Hurdal
+    * Summer 2024 : Calculus II
+    * Fall 2024   : Calculus III
+    * Spring 2025 : Linear Algebra   
 * August 2020 -- May 2024 : Teaching Assistant
   * Florida State University. Teaching Advisor: Dr. Penelope Kirby
     * Spring 2024 : Calculus III Solo Instructor 
@@ -68,7 +97,6 @@ Work experience
     * Led a team of 16 writers, providing topic guidance and content development for company’s signature monthly trade magazine _UTrade_
     * Wrote editorials and summaries for chief editor for 15 editions
     * Finalized printing and distribution of magazine to readers all over Pakistan
-
 * December 2009 -- June 2010: Teaching Assistant
   * COMSATS Institute of Information Technology, Islamabad. Supervisor: Saadia Aziz
     * Conducted lab coding sessions for _Introduction to Programming_ using C++ for 30 students, 4 times a week. 
@@ -89,6 +117,7 @@ Skills
   
 Awards and Honors
 ======
+* Eagle Award (Fall 2026)
 * Outstanding Instructor Award (Fall 2022)
 * Dwight B Goodner Fellowship recepient (Spring 2023)
 * Fulbright Fellowship for PhD (2017 cohort)
