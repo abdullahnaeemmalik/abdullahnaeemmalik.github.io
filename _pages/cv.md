@@ -9,7 +9,7 @@ redirect_from:
 
 {% include base_path %}
 
-A printable version of my CV may be found [here](http://abdullahnaeemmalik.github.io/files/cv.pdf)
+A printable version of my CV may be found [here](http://abdullahnaeemmalik.github.io/files/cv.pdf). My [teaching portfolio](http://abdullahnaeemmalik.github.io/files/dossier.pdf) chronicles my developments in my CV.
 
 Education
 ======
